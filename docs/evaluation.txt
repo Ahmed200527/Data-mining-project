@@ -1,0 +1,21 @@
+ROC-AUC 0.7587 | Average precision 0.3316
+Threshold 0.5000 | TN 44971 FP 168 FN 5641 TP 290
+              precision    recall  f1-score   support
+
+           0     0.8885    0.9963    0.9393     45139
+           1     0.6332    0.0489    0.0908      5931
+
+    accuracy                         0.8863     51070
+   macro avg     0.7609    0.5226    0.5151     51070
+weighted avg     0.8589    0.8863    0.8408     51070
+
+Threshold 0.2061 | TN 39656 FP 5483 FN 3329 TP 2602
+              precision    recall  f1-score   support
+
+           0     0.9226    0.8785    0.9000     45139
+           1     0.3218    0.4387    0.3713      5931
+
+    accuracy                         0.8275     51070
+   macro avg     0.6222    0.6586    0.6356     51070
+weighted avg     0.8528    0.8275    0.8386     51070
+

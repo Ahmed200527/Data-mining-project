@@ -1,0 +1,5 @@
+Age,Income,LoanAmount,CreditScore,MonthsEmployed,NumCreditLines,InterestRate,LoanTerm,DTIRatio,Education,EmploymentType,MaritalStatus,HasMortgage,HasDependents,LoanPurpose,HasCoSigner,Profile
+50,250000,10000,840,240,1,3.2,12,0.05,PhD,Full-time,Married,No,No,Home,Yes,ultra_good_customer
+42,120000,15000,780,120,2,5.5,36,0.15,Master's,Full-time,Married,Yes,Yes,Home,No,good_customer
+22,25000,50000,450,3,8,22.0,60,0.65,High School,Unemployed,Single,No,No,Education,No,bad_customer
+22,25000,50000,450,3,8,22.0,60,0.65,High School,Unemployed,Single,No,No,Education,No,very_bad_customer

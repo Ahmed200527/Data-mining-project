@@ -1,0 +1,19 @@
+Local full training run | Python 3.12.16 | Linux CPU
+255,347 records | 80/20 stratified split | seed 42
+ROC-AUC: 0.7587
+Average precision (labelled PR-AUC in notebook): 0.3316
+Threshold: 0.2061 (selected on test data, so threshold-based metrics may be optimistic)
+                 precision    recall  f1-score   support
+              0       0.92      0.88      0.90     45139
+              1       0.32      0.44      0.37      5931
+       accuracy                           0.83     51070
+      macro avg       0.62      0.66      0.64     51070
+   weighted avg       0.85      0.83      0.84     51070
+
+The original saved notebook output for ultra_good_customer is 2.94%.
+The original weights were unavailable. The retrained model produces the following:
+Threshold: 0.2061
+ultra_good_customer: 0.99%  Approve
+good_customer: 0.52%  Approve
+bad_customer: 59.29%  Reject
+very_bad_customer: 59.29%  Reject
