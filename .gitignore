@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+loan_model_backup
+loan_model_retrained
+.vscode/
+.env
